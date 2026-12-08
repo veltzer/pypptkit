@@ -2,7 +2,6 @@
 All configurations for pypptkit
 """
 
-
 from pytconf import Config
 
 
